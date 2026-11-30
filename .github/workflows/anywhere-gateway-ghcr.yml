@@ -22,7 +22,7 @@ jobs:
       - name: Prepare image context
         run: python3 scripts/prepare_momso_anywhere_image.py --web apps/alpha/desktop/dist --output /tmp/momso-gateway
       - name: Sign in to GHCR
-        uses: docker/login-action@v3
+        uses: docker/login-action@v4
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
