@@ -41,3 +41,15 @@ Windows 개발 환경에는 Rust stable MSVC, Microsoft C++ Build Tools, WebView
 
 WOM 런타임·파일 형식·내부 용어는 채택하지 않는다. 원본 파일 보존 백엔드와 사용자 소유 원격 백업은
 구현했지만, 보존된 원본을 기록 화면에서 다시 읽는 검수 화면, 실제 대용량 자료와 실제 사용자 계정 통합 검증은 아직 남아 있다.
+
+## 라이선스
+
+momso는 [PolyForm Shield License 1.0.0](../../../LICENSE)으로 공개합니다.
+
+- 누구나 무료로 쓰고, 고치고, 다시 배포할 수 있습니다.
+- 단, momso 또는 저작권자가 이 소프트웨어로 제공하는 제품과 경쟁하는 제품을 만드는 데에는 쓸 수 없습니다. 무료로 제공하는 제품도 마찬가지입니다.
+- 다시 배포할 때는 [LICENSE](../../../LICENSE)와 [NOTICE](../../../NOTICE)의 `Required Notice:` 줄을 함께 전달해야 합니다.
+- momso 이름과 로고는 이 라이선스에 포함되지 않습니다. 자세한 내용은 [NOTICE](../../../NOTICE)를 보세요.
+- 2026-11-16 커밋 `548f566` 이전에 공개한 코드는 MIT 라이선스입니다.
+
+License: [PolyForm Shield 1.0.0](https://polyformproject.org/licenses/shield/1.0.0). You may use, change and share momso for any purpose except providing a product that competes with momso. The momso name and logo are not licensed. See [LICENSE](../../../LICENSE) and [NOTICE](../../../NOTICE).
