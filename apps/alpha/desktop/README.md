@@ -52,6 +52,4 @@ momso는 [PolyForm Shield License 1.0.0](../../../LICENSE)으로 공개합니다
 - momso 이름과 로고는 이 라이선스에 포함되지 않습니다. 자세한 내용은 [NOTICE](../../../NOTICE)를 보세요.
 - 2026-11-16 커밋 `548f566` 이전에 공개한 코드는 MIT 라이선스입니다.
 
-GitHub 저장소 옆 칸에는 라이선스가 자동으로 인식되지 않아 "Other" 또는 "NOASSERTION"으로 보입니다. 적용되는 조건은 [LICENSE](../../../LICENSE) 파일 내용입니다.
-
 License: [PolyForm Shield 1.0.0](https://polyformproject.org/licenses/shield/1.0.0). You may use, change and share momso for any purpose except providing a product that competes with momso. The momso name and logo are not licensed. See [LICENSE](../../../LICENSE) and [NOTICE](../../../NOTICE).
